@@ -10933,7 +10933,7 @@
   },
   {
     "id": "whos_who_on_the_picu_team",
-    "title": "Who’s Who on the PICU Team",
+    "title": "Who's Who on Your Child's PICU Medical Team?",
     "status": "published",
     "units": [
       "picu"
@@ -10954,11 +10954,20 @@
     },
     "languages": {
       "en": {
-        "description": "\tA guide to every role on your child's PICU care team, what they do, and how they support your family.",
+        "description": "A guide to every role on your child's PICU care team, what they do, and how they support your family.",
         "content": [
           {
             "type": "text",
-            "markdown": "## Physicians (MD)\n\nThe Physicians on the unit consist of Attendings, Fellows, Residents, and Medical Students. Please see the “Critical Care Doctors” link on the app to learn more about the different roles of the medical team. \n\n## Nurses (RN)\n\nThe RNs on the PICU work 12-hour shifts, either from 7a-7p or 7p-7a. Your child’s Nursing Team provides high-level clinical care while managing the unique physical, emotional, and developmental needs of patients, often acting as a bridge between physicians, patients, and families. \n\n## Patient Care Assistants (PCA)\n\nThe PCAs on the PICU work in 4-, 8-, or 12-hour increments, both day and night. PCAs provide around-the-clock care to patients under the supervision of a nurse.\n\n## Respiratory Therapists (RT)\n\nRTs evaluate, treat, and care for patients with breathing or cardiopulmonary disorders, ranging from asthma to chronic lung diseases and emergency trauma. There is an RT present on the PICU 24 hours a day.\n\n## Child Life Specialist (CLS)\n\nCLS’s are trained to work with children in medical settings, using play and developmental interventions to help children and families adjust to, and understand, their experience in the hospital.\n\n## Art Therapy\n\nArt therapy uses simple art activities to help patients express themselves and develop a sense of well-being through the creative process. You do not have to be an artist to enjoy and take advantage of art’s powers to enhance wellness.\n\n## Music Therapy\n\nMusic therapy can help support a child’s experience through active music making, gentle live music for relaxation, music-supported meditation, and much more.\n\n## Pet Therapy\n\nSpecially trained dogs who visit your hospital room to help children cope and overcome the stress that they may experience during their stay. Ask your Child Life Specialist about our pet therapy schedule.\n\n## Social Work (SW)\n\nSW is available to discuss new diagnoses as well as the crisis of hospitalization and family adjustment to hospitalization. SW can help support your child and family throughout the entire hospital stay.\n\n## Case Management (CM)\n\nTo ensure that patients are receiving the services they need to achieve an optimum quality of life, the CM coordinates treatments and providers, facilitates safe transitions between hospital and outpatient settings and educates patients, families and providers on best health practices and services in the outpatient setting.\n\n## Spiritual Care (SC)\n\nAs partners in healing, SC Providers serve patients, families, visitors and staff through comfort, encouragement and prayer. They embrace life-long learning, respect the dignity and worth of every person, and honor the sacredness of the human spirit. SC services are always free, private and confidential.\n\n## Physical Therapy (PT)\n\nSpecialize in focusing on the large motor groups that contribute to walking, reaching, standing, and many more physical activities.\n\n## Occupational Therapy (OT)\n\nOffer skilled treatment to help individuals achieve independence in all facets of their lives. OT facilitates early mobility, sensory regulation, and developmental support to improve recovery.\n\n## Speech-Language Pathologists (SLP)\n\nAssess, diagnose, treat, and help to prevent communication and swallowing disorders in patients.\n\n## Nutritionists/Dieticians\n\nTrained to care for children with a variety of feeding difficulties. Nutritionists work together with the Dietary team to provide tailored nutritional care that helps support growth, development, and health management. "
+            "markdown": "## Welcome to the Pediatric Intensive Care Unit (PICU)\n\nWelcome to Mass General Hospital for Children. We know having a child in the PICU can be overwhelming, and we want you to feel informed, supported, and included in your child's care.\n\nYour child's care team includes doctors, nurses, advanced practice providers, and other healthcare professionals who work together to provide specialized care.\n\n**You are an essential part of your child's care team.**\n\nWe encourage you to ask questions, share your concerns, and participate in decisions about your child's care.\n\nThe information below will help you understand the different members of the PICU medical team and their roles.\n\n## PICU Attending Physician\n\nA **PICU attending physician** is a doctor who specializes in pediatric critical care medicine and has advanced training in caring for critically ill infants, children, and adolescents.\n\nThe attending physician leads the medical team, oversees your child's medical care, and works closely with you and the healthcare team to develop and adjust your child's treatment plan.\n\n## PICU Fellow\n\nA **PICU fellow** is a doctor who has completed residency training and is receiving additional specialized training in pediatric critical care medicine.\n\nPICU fellows work closely with attending physicians and other members of the medical team to evaluate your child, develop treatment plans, and coordinate care.\n\n## Consulting Physicians and Specialty Teams\n\nDepending on your child's needs, other medical specialists may be involved in their care.\n\nThese physicians have expertise in specific areas of medicine, such as cardiology, neurology, pulmonology, or surgery.\n\nConsulting specialists work with the PICU medical team to provide additional expertise and recommendations for your child's care.\n\n## Resident Physicians\n\n**Resident physicians** are doctors who have graduated from medical school and are completing additional training in a medical specialty.\n\nResidents may participate in your child's care while working under the supervision of PICU attending physicians and fellows.\n\n## Medical Students\n\n**Medical students** are individuals completing their medical education to become physicians.\n\nAs a teaching hospital, Mass General Hospital for Children provides opportunities for medical students to learn alongside experienced healthcare professionals.\n\nMedical students may participate in your child's care under the supervision of physicians.\n\n## We're Here to Help\n\nWe understand that many different healthcare professionals may be involved in your child's care.\n\nEvery member of the team should introduce themselves and explain their role.\n\n**If you're ever unsure who someone is or what their role is, please ask.**\n\nWe want you to feel comfortable asking questions and being an active partner in your child's care."
+          }
+        ]
+      },
+      "es": {
+        "description": "Una guía de cada función dentro del equipo de atención de la PICU de su hijo, lo que hace cada persona y cómo apoya a su familia.",
+        "content": [
+          {
+            "type": "text",
+            "markdown": "## Le damos la bienvenida a la Unidad de Cuidados Intensivos Pediátricos (PICU)\n\nLe damos la bienvenida a Mass General Hospital for Children. Sabemos que tener a un hijo en la PICU puede ser abrumador, y queremos que se sienta informado, apoyado e incluido en la atención de su hijo.\n\nEl equipo de atención de su hijo incluye médicos, enfermeros, profesionales de práctica avanzada y otros profesionales de la salud que trabajan juntos para brindar atención especializada.\n\n**Usted es una parte esencial del equipo de atención de su hijo.**\n\nLe animamos a hacer preguntas, compartir sus inquietudes y participar en las decisiones sobre la atención de su hijo.\n\nLa información que aparece a continuación le ayudará a conocer a los diferentes miembros del equipo médico de la PICU y sus funciones.\n\n## Médico tratante de la PICU\n\nUn **médico tratante de la PICU** es un médico especializado en medicina de cuidados críticos pediátricos, con formación avanzada en la atención de bebés, niños y adolescentes en estado crítico.\n\nEl médico tratante dirige al equipo médico, supervisa la atención médica de su hijo y trabaja en estrecha colaboración con usted y con el equipo de salud para desarrollar y ajustar el plan de tratamiento de su hijo.\n\n## Médico becario de la PICU (fellow)\n\nUn **médico becario de la PICU (fellow)** es un médico que ya completó su residencia y está recibiendo formación especializada adicional en medicina de cuidados críticos pediátricos.\n\nLos becarios de la PICU trabajan en estrecha colaboración con los médicos tratantes y otros miembros del equipo médico para evaluar a su hijo, desarrollar planes de tratamiento y coordinar la atención.\n\n## Médicos consultores y equipos de especialidades\n\nSegún las necesidades de su hijo, es posible que participen en su atención otros especialistas médicos.\n\nEstos médicos tienen experiencia en áreas específicas de la medicina, como cardiología, neurología, neumología o cirugía.\n\nLos especialistas consultores trabajan con el equipo médico de la PICU para aportar conocimientos y recomendaciones adicionales sobre la atención de su hijo.\n\n## Médicos residentes\n\nLos **médicos residentes** son médicos que se graduaron de la facultad de medicina y están completando formación adicional en una especialidad médica.\n\nLos residentes pueden participar en la atención de su hijo bajo la supervisión de los médicos tratantes y los becarios de la PICU.\n\n## Estudiantes de medicina\n\nLos **estudiantes de medicina** son personas que están completando su formación médica para convertirse en médicos.\n\nComo hospital universitario, Mass General Hospital for Children ofrece a los estudiantes de medicina la oportunidad de aprender junto a profesionales de la salud con experiencia.\n\nLos estudiantes de medicina pueden participar en la atención de su hijo bajo la supervisión de los médicos.\n\n## Estamos aquí para ayudarle\n\nEntendemos que muchos profesionales de la salud diferentes pueden participar en la atención de su hijo.\n\nCada miembro del equipo debe presentarse y explicar su función.\n\n**Si en algún momento no está seguro de quién es alguien o cuál es su función, por favor pregunte.**\n\nQueremos que se sienta cómodo haciendo preguntas y siendo un socio activo en la atención de su hijo."
           }
         ]
       }
@@ -10988,221 +10997,127 @@
     ],
     "notes": null,
     "description": {
-      "en": "\tA guide to every role on your child's PICU care team, what they do, and how they support your family."
+      "en": "A guide to every role on your child's PICU care team, what they do, and how they support your family.",
+      "es": "Una guía de cada función dentro del equipo de atención de la PICU de su hijo, lo que hace cada persona y cómo apoya a su familia."
     },
     "blocks": [
+      {
+        "id": "section_7bz5uva9",
+        "type": "section",
+        "title": {
+          "en": "Welcome to the Pediatric Intensive Care Unit (PICU)",
+          "es": "Le damos la bienvenida a la Unidad de Cuidados Intensivos Pediátricos (PICU)"
+        }
+      },
+      {
+        "id": "text_e575ecv1",
+        "type": "text",
+        "markdown": {
+          "en": "Welcome to Mass General Hospital for Children. We know having a child in the PICU can be overwhelming, and we want you to feel informed, supported, and included in your child's care.\n\nYour child's care team includes doctors, nurses, advanced practice providers, and other healthcare professionals who work together to provide specialized care.\n\n**You are an essential part of your child's care team.**\n\nWe encourage you to ask questions, share your concerns, and participate in decisions about your child's care.\n\nThe information below will help you understand the different members of the PICU medical team and their roles.",
+          "es": "Le damos la bienvenida a Mass General Hospital for Children. Sabemos que tener a un hijo en la PICU puede ser abrumador, y queremos que se sienta informado, apoyado e incluido en la atención de su hijo.\n\nEl equipo de atención de su hijo incluye médicos, enfermeros, profesionales de práctica avanzada y otros profesionales de la salud que trabajan juntos para brindar atención especializada.\n\n**Usted es una parte esencial del equipo de atención de su hijo.**\n\nLe animamos a hacer preguntas, compartir sus inquietudes y participar en las decisiones sobre la atención de su hijo.\n\nLa información que aparece a continuación le ayudará a conocer a los diferentes miembros del equipo médico de la PICU y sus funciones."
+        }
+      },
       {
         "id": "physicians_md",
         "type": "section",
         "title": {
-          "en": "Physicians (MD)"
+          "en": "PICU Attending Physician",
+          "es": "Médico tratante de la PICU"
         }
       },
       {
         "id": "physicians_md_text",
         "type": "text",
         "markdown": {
-          "en": "The Physicians on the unit consist of Attendings, Fellows, Residents, and Medical Students. Please see the “Critical Care Doctors” link on the app to learn more about the different roles of the medical team. "
+          "en": "A **PICU attending physician** is a doctor who specializes in pediatric critical care medicine and has advanced training in caring for critically ill infants, children, and adolescents.\n\nThe attending physician leads the medical team, oversees your child's medical care, and works closely with you and the healthcare team to develop and adjust your child's treatment plan.",
+          "es": "Un **médico tratante de la PICU** es un médico especializado en medicina de cuidados críticos pediátricos, con formación avanzada en la atención de bebés, niños y adolescentes en estado crítico.\n\nEl médico tratante dirige al equipo médico, supervisa la atención médica de su hijo y trabaja en estrecha colaboración con usted y con el equipo de salud para desarrollar y ajustar el plan de tratamiento de su hijo."
         }
       },
       {
         "id": "nurses_rn",
         "type": "section",
         "title": {
-          "en": "Nurses (RN)"
+          "en": "PICU Fellow",
+          "es": "Médico becario de la PICU (fellow)"
         }
       },
       {
         "id": "nurses_rn_text",
         "type": "text",
         "markdown": {
-          "en": "The RNs on the PICU work 12-hour shifts, either from 7a-7p or 7p-7a. Your child’s Nursing Team provides high-level clinical care while managing the unique physical, emotional, and developmental needs of patients, often acting as a bridge between physicians, patients, and families. "
+          "en": "A **PICU fellow** is a doctor who has completed residency training and is receiving additional specialized training in pediatric critical care medicine.\n\nPICU fellows work closely with attending physicians and other members of the medical team to evaluate your child, develop treatment plans, and coordinate care.",
+          "es": "Un **médico becario de la PICU (fellow)** es un médico que ya completó su residencia y está recibiendo formación especializada adicional en medicina de cuidados críticos pediátricos.\n\nLos becarios de la PICU trabajan en estrecha colaboración con los médicos tratantes y otros miembros del equipo médico para evaluar a su hijo, desarrollar planes de tratamiento y coordinar la atención."
         }
       },
       {
         "id": "patient_care_assistants_pca",
         "type": "section",
         "title": {
-          "en": "Patient Care Assistants (PCA)"
+          "en": "Consulting Physicians and Specialty Teams",
+          "es": "Médicos consultores y equipos de especialidades"
         }
       },
       {
         "id": "patient_care_assistants_pca_text",
         "type": "text",
         "markdown": {
-          "en": "The PCAs on the PICU work in 4-, 8-, or 12-hour increments, both day and night. PCAs provide around-the-clock care to patients under the supervision of a nurse."
+          "en": "Depending on your child's needs, other medical specialists may be involved in their care.\n\nThese physicians have expertise in specific areas of medicine, such as cardiology, neurology, pulmonology, or surgery.\n\nConsulting specialists work with the PICU medical team to provide additional expertise and recommendations for your child's care.",
+          "es": "Según las necesidades de su hijo, es posible que participen en su atención otros especialistas médicos.\n\nEstos médicos tienen experiencia en áreas específicas de la medicina, como cardiología, neurología, neumología o cirugía.\n\nLos especialistas consultores trabajan con el equipo médico de la PICU para aportar conocimientos y recomendaciones adicionales sobre la atención de su hijo."
         }
       },
       {
         "id": "respiratory_therapists_rt",
         "type": "section",
         "title": {
-          "en": "Respiratory Therapists (RT)"
+          "en": "Resident Physicians",
+          "es": "Médicos residentes"
         }
       },
       {
         "id": "respiratory_therapists_rt_text",
         "type": "text",
         "markdown": {
-          "en": "RTs evaluate, treat, and care for patients with breathing or cardiopulmonary disorders, ranging from asthma to chronic lung diseases and emergency trauma. There is an RT present on the PICU 24 hours a day."
+          "en": "**Resident physicians** are doctors who have graduated from medical school and are completing additional training in a medical specialty.\n\nResidents may participate in your child's care while working under the supervision of PICU attending physicians and fellows.",
+          "es": "Los **médicos residentes** son médicos que se graduaron de la facultad de medicina y están completando formación adicional en una especialidad médica.\n\nLos residentes pueden participar en la atención de su hijo bajo la supervisión de los médicos tratantes y los becarios de la PICU."
         }
       },
       {
         "id": "child_life_specialist_cls",
         "type": "section",
         "title": {
-          "en": "Child Life Specialist (CLS)"
+          "en": "Medical Students",
+          "es": "Estudiantes de medicina"
         }
       },
       {
         "id": "child_life_specialist_cls_text",
         "type": "text",
         "markdown": {
-          "en": "CLS’s are trained to work with children in medical settings, using play and developmental interventions to help children and families adjust to, and understand, their experience in the hospital."
+          "en": "**Medical students** are individuals completing their medical education to become physicians.\n\nAs a teaching hospital, Mass General Hospital for Children provides opportunities for medical students to learn alongside experienced healthcare professionals.\n\nMedical students may participate in your child's care under the supervision of physicians.",
+          "es": "Los **estudiantes de medicina** son personas que están completando su formación médica para convertirse en médicos.\n\nComo hospital universitario, Mass General Hospital for Children ofrece a los estudiantes de medicina la oportunidad de aprender junto a profesionales de la salud con experiencia.\n\nLos estudiantes de medicina pueden participar en la atención de su hijo bajo la supervisión de los médicos."
         }
       },
       {
         "id": "art_therapy",
         "type": "section",
         "title": {
-          "en": "Art Therapy"
+          "en": "We're Here to Help",
+          "es": "Estamos aquí para ayudarle"
         }
       },
       {
         "id": "art_therapy_text",
         "type": "text",
         "markdown": {
-          "en": "Art therapy uses simple art activities to help patients express themselves and develop a sense of well-being through the creative process. You do not have to be an artist to enjoy and take advantage of art’s powers to enhance wellness."
-        }
-      },
-      {
-        "id": "music_therapy",
-        "type": "section",
-        "title": {
-          "en": "Music Therapy"
-        }
-      },
-      {
-        "id": "music_therapy_text",
-        "type": "text",
-        "markdown": {
-          "en": "Music therapy can help support a child’s experience through active music making, gentle live music for relaxation, music-supported meditation, and much more."
-        }
-      },
-      {
-        "id": "pet_therapy",
-        "type": "section",
-        "title": {
-          "en": "Pet Therapy"
-        }
-      },
-      {
-        "id": "pet_therapy_text",
-        "type": "text",
-        "markdown": {
-          "en": "Specially trained dogs who visit your hospital room to help children cope and overcome the stress that they may experience during their stay. Ask your Child Life Specialist about our pet therapy schedule."
-        }
-      },
-      {
-        "id": "social_work_sw",
-        "type": "section",
-        "title": {
-          "en": "Social Work (SW)"
-        }
-      },
-      {
-        "id": "social_work_sw_text",
-        "type": "text",
-        "markdown": {
-          "en": "SW is available to discuss new diagnoses as well as the crisis of hospitalization and family adjustment to hospitalization. SW can help support your child and family throughout the entire hospital stay."
-        }
-      },
-      {
-        "id": "case_management_cm",
-        "type": "section",
-        "title": {
-          "en": "Case Management (CM)"
-        }
-      },
-      {
-        "id": "case_management_cm_text",
-        "type": "text",
-        "markdown": {
-          "en": "To ensure that patients are receiving the services they need to achieve an optimum quality of life, the CM coordinates treatments and providers, facilitates safe transitions between hospital and outpatient settings and educates patients, families and providers on best health practices and services in the outpatient setting."
-        }
-      },
-      {
-        "id": "spiritual_care_sc",
-        "type": "section",
-        "title": {
-          "en": "Spiritual Care (SC)"
-        }
-      },
-      {
-        "id": "spiritual_care_sc_text",
-        "type": "text",
-        "markdown": {
-          "en": "As partners in healing, SC Providers serve patients, families, visitors and staff through comfort, encouragement and prayer. They embrace life-long learning, respect the dignity and worth of every person, and honor the sacredness of the human spirit. SC services are always free, private and confidential."
-        }
-      },
-      {
-        "id": "physical_therapy_pt",
-        "type": "section",
-        "title": {
-          "en": "Physical Therapy (PT)"
-        }
-      },
-      {
-        "id": "physical_therapy_pt_text",
-        "type": "text",
-        "markdown": {
-          "en": "Specialize in focusing on the large motor groups that contribute to walking, reaching, standing, and many more physical activities."
-        }
-      },
-      {
-        "id": "occupational_therapy_ot",
-        "type": "section",
-        "title": {
-          "en": "Occupational Therapy (OT)"
-        }
-      },
-      {
-        "id": "occupational_therapy_ot_text",
-        "type": "text",
-        "markdown": {
-          "en": "Offer skilled treatment to help individuals achieve independence in all facets of their lives. OT facilitates early mobility, sensory regulation, and developmental support to improve recovery."
-        }
-      },
-      {
-        "id": "speech_language_pathologists_slp",
-        "type": "section",
-        "title": {
-          "en": "Speech-Language Pathologists (SLP)"
-        }
-      },
-      {
-        "id": "speech_language_pathologists_slp_text",
-        "type": "text",
-        "markdown": {
-          "en": "Assess, diagnose, treat, and help to prevent communication and swallowing disorders in patients."
-        }
-      },
-      {
-        "id": "nutritionists_dieticians",
-        "type": "section",
-        "title": {
-          "en": "Nutritionists/Dieticians"
-        }
-      },
-      {
-        "id": "nutritionists_dieticians_text",
-        "type": "text",
-        "markdown": {
-          "en": "Trained to care for children with a variety of feeding difficulties. Nutritionists work together with the Dietary team to provide tailored nutritional care that helps support growth, development, and health management. "
+          "en": "We understand that many different healthcare professionals may be involved in your child's care.\n\nEvery member of the team should introduce themselves and explain their role.\n\n**If you're ever unsure who someone is or what their role is, please ask.**\n\nWe want you to feel comfortable asking questions and being an active partner in your child's care.",
+          "es": "Entendemos que muchos profesionales de la salud diferentes pueden participar en la atención de su hijo.\n\nCada miembro del equipo debe presentarse y explicar su función.\n\n**Si en algún momento no está seguro de quién es alguien o cuál es su función, por favor pregunte.**\n\nQueremos que se sienta cómodo haciendo preguntas y siendo un socio activo en la atención de su hijo."
         }
       }
     ],
-    "updatedAt": "2026-10-30T19:56:29.709Z"
+    "titleTranslations": {
+      "es": "¿Quién es quién en el equipo médico de la PICU de su hijo?"
+    },
+    "updatedAt": "2026-12-22T17:19:50.632Z"
   },
   {
     "id": "gift_shop_and_flower_shop",
